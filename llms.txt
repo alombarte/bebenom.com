@@ -6,7 +6,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 
 ## Llistes
 
-- [Tots els noms](https://bebenom.com/noms/): 9.230 noms per ordre alfabètic
+- [Tots els noms](https://bebenom.com/noms/): 9.231 noms per ordre alfabètic
 - [Noms de nena](https://bebenom.com/noms-de-nena/)
 - [Noms de nen](https://bebenom.com/noms-de-nen/)
 - [Super populars](https://bebenom.com/super-populars/): Els que més es posen avui a Catalunya.
@@ -239,6 +239,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Gaia](https://bebenom.com/nom/gaia/)
 - [Gala](https://bebenom.com/nom/gala/)
 - [Gal·la](https://bebenom.com/nom/galla/)
+- [Gaugeric](https://bebenom.com/nom/gaugeric/)
 - [Genís](https://bebenom.com/nom/gen%C3%ADs/)
 - [Georgina](https://bebenom.com/nom/georgina/)
 - [Gerard](https://bebenom.com/nom/gerard/)
