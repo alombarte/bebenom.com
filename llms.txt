@@ -6,7 +6,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 
 ## Llistes
 
-- [Tots els noms](https://bebenom.com/noms/): 9.231 noms per ordre alfabètic
+- [Tots els noms](https://bebenom.com/noms/): 9.240 noms per ordre alfabètic
 - [Noms de nena](https://bebenom.com/noms-de-nena/)
 - [Noms de nen](https://bebenom.com/noms-de-nen/)
 - [Super populars](https://bebenom.com/super-populars/): Els que més es posen avui a Catalunya.
@@ -171,6 +171,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Carmen](https://bebenom.com/nom/carmen/)
 - [Cataleya](https://bebenom.com/nom/cataleya/)
 - [Catalina](https://bebenom.com/nom/catalina/)
+- [Celdoni](https://bebenom.com/nom/celdoni/)
 - [Celia](https://bebenom.com/nom/celia/)
 - [Cesc](https://bebenom.com/nom/cesc/)
 - [Chloe](https://bebenom.com/nom/chloe/)
@@ -233,11 +234,13 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Fontcalda](https://bebenom.com/nom/fontcalda/)
 - [Fontsanta](https://bebenom.com/nom/fontsanta/)
 - [Francisco](https://bebenom.com/nom/francisco/)
+- [Fruitós](https://bebenom.com/nom/fruit%C3%B3s/)
 - [Gabriel](https://bebenom.com/nom/gabriel/)
 - [Gabriela](https://bebenom.com/nom/gabriela/)
 - [Gael](https://bebenom.com/nom/gael/)
 - [Gaia](https://bebenom.com/nom/gaia/)
 - [Gala](https://bebenom.com/nom/gala/)
+- [Galderic](https://bebenom.com/nom/galderic/)
 - [Gal·la](https://bebenom.com/nom/galla/)
 - [Gaugeric](https://bebenom.com/nom/gaugeric/)
 - [Genís](https://bebenom.com/nom/gen%C3%ADs/)
@@ -281,6 +284,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Isaac](https://bebenom.com/nom/isaac/)
 - [Isabel](https://bebenom.com/nom/isabel/)
 - [Isabella](https://bebenom.com/nom/isabella/)
+- [Iscle](https://bebenom.com/nom/iscle/)
 - [Ishak](https://bebenom.com/nom/ishak/)
 - [Ismael](https://bebenom.com/nom/ismael/)
 - [Isona](https://bebenom.com/nom/isona/)
@@ -308,6 +312,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Julia](https://bebenom.com/nom/julia/)
 - [Júlia](https://bebenom.com/nom/j%C3%BAlia/)
 - [Julieta](https://bebenom.com/nom/julieta/)
+- [Julita](https://bebenom.com/nom/julita/)
 - [Juna](https://bebenom.com/nom/juna/)
 - [June](https://bebenom.com/nom/june/)
 - [Kai](https://bebenom.com/nom/kai/)
@@ -382,6 +387,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Max](https://bebenom.com/nom/max/)
 - [Máximo](https://bebenom.com/nom/m%C3%A1ximo/)
 - [Maya](https://bebenom.com/nom/maya/)
+- [Medir](https://bebenom.com/nom/medir/)
 - [Mel](https://bebenom.com/nom/mel/)
 - [Mercè](https://bebenom.com/nom/merc%C3%A8/)
 - [Meritxell](https://bebenom.com/nom/meritxell/)
@@ -430,6 +436,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Òscar](https://bebenom.com/nom/%C3%B2scar/)
 - [Oussaid](https://bebenom.com/nom/oussaid/)
 - [Pablo](https://bebenom.com/nom/pablo/)
+- [Pacià](https://bebenom.com/nom/paci%C3%A0/)
 - [Paller](https://bebenom.com/nom/paller/)
 - [Pau](https://bebenom.com/nom/pau/)
 - [Paula](https://bebenom.com/nom/paula/)
@@ -459,6 +466,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Romeo](https://bebenom.com/nom/romeo/)
 - [Roser](https://bebenom.com/nom/roser/)
 - [Rovella](https://bebenom.com/nom/rovella/)
+- [Sadurní](https://bebenom.com/nom/sadurn%C3%AD/)
 - [Safwan](https://bebenom.com/nom/safwan/)
 - [Salma](https://bebenom.com/nom/salma/)
 - [Salut](https://bebenom.com/nom/salut/)
@@ -477,6 +485,7 @@ Les xifres de popularitat són de l'Institut d'Estadística de Catalunya (Idesca
 - [Sofia](https://bebenom.com/nom/sofia/)
 - [Tanit](https://bebenom.com/nom/tanit/)
 - [Tasnim](https://bebenom.com/nom/tasnim/)
+- [Tecla](https://bebenom.com/nom/tecla/)
 - [Teo](https://bebenom.com/nom/teo/)
 - [Teresa](https://bebenom.com/nom/teresa/)
 - [Theo](https://bebenom.com/nom/theo/)
